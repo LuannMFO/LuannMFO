@@ -1,16 +1,17 @@
-## Hi there 👋
+## Bem Vindo,
 
-<!--
-**LuannMFO/LuannMFO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Graduando em Sistemas de Informação - UFVJM
 
-Here are some ideas to get you started:
+## 💻 Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,mysql,java,html,js,python" />
+</p>
+
+- C++
+- SQL
+- Java
+- HTML
+- JavaScript
+- Python
+- Outras tecnologias em aprendizado 🚀
